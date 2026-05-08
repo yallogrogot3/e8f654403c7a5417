@@ -1,0 +1,8 @@
+Video URL:
+https://yallogrogot3.github.io/player/?list=https://raw.githubusercontent.com/yallogrogot3/e8f654403c7a5417/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://yallogrogot3.github.io/player/?list=https://raw.githubusercontent.com/yallogrogot3/e8f654403c7a5417/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Visit - RareToonsIndia for More Animes In Hindi!): https://user-images.dizzyhost.tech/subtitles/1de34d399ba972dffa5159c4de34e5f5.ass
